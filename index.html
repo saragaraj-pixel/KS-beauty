@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KS Beauty | Kozmetički salon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link rel="icon" type="image/svg+xml" href="./ks-beauty-logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <nav class="navbar navbar-expand-lg navbar-dark site-nav">
+        <div class="container py-2">
+          <a class="navbar-brand brand-lockup" href="#home">
+            <img src="./ks-beauty-logo.svg" alt="KS Beauty logo" class="brand-logo">
+            <span class="brand-text">KS Beauty</span>
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNav">
+            <ul class="navbar-nav ms-auto gap-lg-3 align-items-lg-center">
+              <li class="nav-item"><a class="nav-link active" href="#home">Početna</a></li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#tretmani" role="button" data-bs-toggle="dropdown" aria-expanded="false">Usluge</a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#tretmani">Njega lica</a></li>
+                  <li><a class="dropdown-item" href="#tretmani">Njega tijela</a></li>
+                  <li><a class="dropdown-item" href="#tretmani">Obrve i trepavice</a></li>
+                  <li><a class="dropdown-item" href="#tretmani">Manikura i pedikura</a></li>
+                  <li><a class="dropdown-item" href="#tretmani">Profesionalni makeup</a></li>
+                </ul>
+              </li>
+              <li class="nav-item"><a class="nav-link" href="cjenik.html">Cjenik</a></li>
+              <li class="nav-item"><a class="nav-link" href="o_nama.html">O nama</a></li>
+              <li class="nav-item"><a class="nav-link" href="#recenzije">Recenzije</a></li>
+              <li class="nav-item"><a class="nav-link" href="#kontakt">Kontakt</a></li>
+              <li class="nav-item"><a class="nav-link nav-cta" href="#rezervacije">Rezervacija</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section-new">
+        <div class="hero-background"></div>
+        <div class="hero-content">
+          <div class="container text-center position-relative">
+            <h1 class="hero-welcome-title">Dobrodošli u KS Beauty salon</h1>
+            <p class="hero-welcome-subtitle">u kojemu brinemo o Vašoj ljepoti</p>
+            <a href="#tretmani" class="btn btn-gold mt-4">Pogledajte usluge</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="tretmani" class="services-showcase section-soft">
+        <div class="container">
+          <div class="services-intro text-center mx-auto">
+            <p class="services-script">Dobrodošli u naš salon</p>
+            <div class="services-divider"><span></span></div>
+            <p class="services-description">KS Beauty je mjesto gdje se možete opustiti u ugodnom ambijentu i uživati u opuštajućim tretmanima našeg stručnog osoblja. Nudimo tretmane lica i tijela, uslugu depilacije, masaže, njegu ruku i stopala, kao i tretmane obrva i trepavica.</p>
+          </div>
+
+          <div id="servicesSlider" class="row g-4 services-cards">
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./trepavice.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>NJEGA OBRVA I TREPAVICA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./depilacija.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>DEPILACIJA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./tijelo.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>NJEGA TIJELA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./lice.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>NJEGA LICA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./nokti.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>MANIKURA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./masaža.jpg');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>MASAŽE</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-6 col-xl-4 service-slide">
+              <article class="service-feature-card">
+                <div class="service-feature-image" style="background-image: url('./pedikura.png');"></div>
+                <div class="service-feature-content">
+                  <p class="service-feature-script">Usluga</p>
+                  <h3>PEDIKURA</h3>
+                  <a href="#kontakt" class="service-feature-btn">Detaljnije</a>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="services-nav-arrows">
+            <button id="servicesPrev" type="button" aria-label="Prikaži prethodne usluge"><i class="bi bi-chevron-left"></i></button>
+            <button id="servicesNext" type="button" aria-label="Prikaži sljedeće usluge"><i class="bi bi-chevron-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+
+      <section id="recenzije" class="content-section">
+        <div class="container">
+          <div class="section-heading text-center mx-auto">
+            <span class="section-label">Recenzije</span>
+            <h2>Što kažu klijentice koje nam se vraćaju.</h2>
+            <p>Iskustva su važna jednako kao i rezultat tretmana. Ovo su neke od poruka koje najbolje opisuju KS Beauty.</p>
+          </div>
+
+          <div class="row g-4 mt-1">
+            <div class="col-md-4">
+              <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p>"Najljepši lash lift koji sam ikad imala. Trepavice izgledaju prirodno, a lice odmah djeluje odmornije."</p>
+                <strong>Marija</strong>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="review-card review-card-featured">
+                <div class="review-stars">★★★★★</div>
+                <p>"Usluga je detaljna, salon je prekrasno uređen i sve je jako profesionalno. Posebno mi se sviđa osjećaj opuštenosti."</p>
+                <strong>Ivana</strong>
+              </article>
+            </div>
+            <div class="col-md-4">
+              <article class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p>"Manikura mi je trajala duže nego inače, a boja je ostala savršena. Vraćam se sigurno i na pedikuru."</p>
+                <strong>Lea</strong>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="poklon-bon" class="gift-section">
+        <div class="gift-overlay"></div>
+        <div class="container gift-content text-center">
+          <p class="gift-script">Iznenadite najdraže</p>
+          <h2 class="gift-title">POKLON BON</h2>
+          <p class="gift-text">Svojim najdražima možete pokloniti naš poklon bon sa tretmanom po izboru.</p>
+        </div>
+      </section>
+
+      <section id="kontakt" class="content-section section-soft contact-location-section">
+        <div class="container">
+          <div class="contact-location-heading text-center">
+            <p class="services-script">Gdje se nalazimo</p>
+            <h2>KAKO DO NAS?</h2>
+          </div>
+
+          <div class="row g-4 justify-content-center contact-location-info text-center">
+            <div class="col-md-10 col-lg-5">
+              <article class="contact-location-card">
+                <h3>RADNO VRIJEME</h3>
+                <div class="working-hours-list">
+                  <div class="working-hours-row">
+                    <span>Ponedjeljak, utorak, četvrtak</span>
+                    <strong>12:00 - 20:00h</strong>
+                  </div>
+                  <div class="working-hours-row">
+                    <span>Srijeda, petak</span>
+                    <strong>09:00 - 17:00h</strong>
+                  </div>
+                  <div class="working-hours-row">
+                    <span>Subota i nedjelja</span>
+                    <strong>Zatvoreno</strong>
+                  </div>
+                </div>
+              </article>
+            </div>
+            <div class="col-md-10 col-lg-5">
+              <article class="contact-location-card">
+                <h3>KONTAKTI</h3>
+                <div class="contact-info-list">
+                  <div class="contact-info-row">
+                    <span>Adresa</span>
+                    <strong>Stjepana Radića 13, 33 000 Virovitica</strong>
+                  </div>
+                  <div class="contact-info-row">
+                    <span>Sanja mobitel</span>
+                    <strong>098/182-1853</strong>
+                  </div>
+                  <div class="contact-info-row">
+                    <span>Katarina mobitel</span>
+                    <strong>099/658-2860</strong>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="contact-location-map-wrap">
+            <iframe
+              class="contact-location-map"
+              src="https://www.google.com/maps?q=Stjepana+Radi%C4%87a+13,+Virovitica&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Lokacija salona KS Beauty">
+            </iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="društvene-mreže" class="social-section">
+        <div class="social-overlay"></div>
+        <div class="container social-content text-center">
+          <h2>DRUŠTVENE MREŽE</h2>
+          <p>Pratite nas putem društvenih mreža, gdje možete vidjeti mnoge korisne informacije, razne promocije, iskustva i slike naših radova.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="rezervacije" class="content-section section-soft reservation-section">
+        <div class="container">
+          <div class="section-heading text-center mx-auto">
+            <span class="section-label">Rezervacije</span>
+            <h2>Rezervirajte svoj termin.</h2>
+            <p>Ispunite formu ispod i javit ćemo vam se s prijedlogom termina koji odgovara vašem rasporedu.</p>
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-lg-9 col-xl-8">
+              <form class="booking-form reservation-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label">Ime i prezime</label>
+                    <input type="text" class="form-control" placeholder="Unesite ime">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">E-mail</label>
+                    <input type="email" class="form-control" placeholder="Unesite e-mail">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Usluga</label>
+                    <select class="form-select">
+                      <option>Odaberite uslugu</option>
+                      <option>Njega lica</option>
+                      <option>Obrve i trepavice</option>
+                      <option>Depilacija</option>
+                      <option>Manikura i pedikura</option>
+                      <option>Masaže</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">Preferirani termin</label>
+                    <input type="text" class="form-control" placeholder="Npr. petak popodne">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label">Poruka</label>
+                    <textarea class="form-control" rows="5" placeholder="Napišite što vam treba i kada biste voljeli doći."></textarea>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-3 align-items-center justify-content-center justify-content-md-start">
+                    <button type="submit" class="btn btn-pink">Pošalji upit</button>
+                    <span class="form-hint">Odgovaramo što je prije moguće tijekom radnog vremena.</span>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+        <div>
+          <strong>KS Beauty</strong>
+        </div>
+        <div class="footer-links">
+          <a href="#home">Početna</a>
+          <a href="#cjenik">Cjenik</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const slider = document.getElementById('servicesSlider');
+      const prevBtn = document.getElementById('servicesPrev');
+      const nextBtn = document.getElementById('servicesNext');
+
+      if (!slider || !prevBtn || !nextBtn) {
+        return;
+      }
+
+      const slides = Array.from(slider.querySelectorAll('.service-slide'));
+      let startIndex = 0;
+
+      function getVisibleCount() {
+        if (window.innerWidth >= 1200) return 3;
+        if (window.innerWidth >= 768) return 2;
+        return 1;
+      }
+
+      function renderSlides() {
+        const visibleCount = getVisibleCount();
+        const maxStart = Math.max(0, slides.length - visibleCount);
+
+        if (startIndex > maxStart) {
+          startIndex = maxStart;
+        }
+
+        slides.forEach(function (slide, index) {
+          slide.style.display = index >= startIndex && index < startIndex + visibleCount ? '' : 'none';
+        });
+
+        prevBtn.disabled = startIndex === 0;
+        nextBtn.disabled = startIndex >= maxStart;
+      }
+
+      prevBtn.addEventListener('click', function () {
+        startIndex = Math.max(0, startIndex - getVisibleCount());
+        renderSlides();
+      });
+
+      nextBtn.addEventListener('click', function () {
+        const visibleCount = getVisibleCount();
+        const maxStart = Math.max(0, slides.length - visibleCount);
+        startIndex = Math.min(maxStart, startIndex + visibleCount);
+        renderSlides();
+      });
+
+      window.addEventListener('resize', renderSlides);
+      renderSlides();
+    });
+  </script>
+</body>
+</html>
